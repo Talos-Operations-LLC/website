@@ -6,19 +6,20 @@ snapshot unchanged into `dist/demo/`; Netlify deploys website `main`.
 
 Five real North Carolina properties are replayed from captured public records.
 Search lists all five as the app's search rows, with a note that searching does not
-run in the demo; typing narrows the five. Each property has its findings, chain,
-mortgages, documents, parcel map, title report and record-pack export, and Update
-records replays its captured search step by step. A sample account shows Matters with
-three sample matters and Home's upcoming closings. Saving, moving, deleting and every
+run in the demo; typing narrows the five. Each property has its findings, chain of
+title, loans, documents and parcel map; on a wide screen the chain sits beside the deed,
+and tapping a page zooms in on that spot. A sample account shows Matters with three
+sample matters. There are no notifications: the bell, What's new and the Notifications
+settings are left out. Saving, moving, deleting and every
 request are refused with a note that the demo saves and sends nothing.
 
 The demo is the Fee Simple production app built to run with no server, so it looks and
-works like the product: the same Home, Search, Matters, property tabs, title report,
-Settings and light and dark themes. `index.html` loads the bundled app from `assets/`;
+works like the product: the same Home, Search, Matters, property tabs, Settings and
+light and dark themes. `index.html` loads the bundled app from `assets/`;
 `data/demo.json` supplies the five captured property records, and the app answers its
 own searches from them in the browser. Routes sit after the `#`. Maps use Leaflet;
 PDF.js renders saved PDFs with the plain JavaScript decoders in `pdf/`, because the
-demo's content policy does not allow wasm; JSZip exports records.
+demo's content policy does not allow wasm.
 `THIRD-PARTY-LICENSES.txt` carries the bundled packages' licenses.
 
 ## Public snapshot
